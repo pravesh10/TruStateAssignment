@@ -1,0 +1,11 @@
+Customer ID,Customer Name,Phone Number,Gender,Age,Customer Region,Customer Type,Product ID,Product Name,Brand,Product Category,Tags,Quantity,Price per Unit,Discount Percentage,Total Amount,Final Amount,Date,Payment Method,Order Status,Delivery Type,Store ID,Store Location,Salesperson ID,Employee Name
+C001,John Smith,9876543210,Male,35,North,Regular,P001,Wireless Headphones,Sony,Electronics,wireless,audio,premium,2,129.99,10,259.98,233.98,2023-10-15,Credit Card,Delivered,Express,S001,Downtown Mall,E001,Alice Johnson
+C002,Emma Wilson,9876543211,Female,28,South,Premium,P002,Running Shoes,Nike,Sports,footwear,running,1,89.99,5,89.99,85.49,2023-10-16,Debit Card,Delivered,Standard,S002,City Center,E002,Bob Williams
+C003,Michael Brown,9876543212,Male,42,East,Regular,P003,Laptop,Dell,Electronics,computing,premium,1,999.99,15,999.99,849.99,2023-10-17,Credit Card,Pending,Express,S003,Tech Park,E003,Charlie Davis
+C004,Sarah Johnson,9876543213,Female,31,West,Premium,P004,Smart Watch,Apple,Electronics,wearable,smart,1,399.99,0,399.99,399.99,2023-10-18,UPI,Shipped,Standard,S001,Downtown Mall,E001,Alice Johnson
+C005,Robert Taylor,9876543214,Male,25,Central,Regular,P005,Backpack,Samsonite,Travel,luggage,travel,1,79.99,20,79.99,63.99,2023-10-19,Cash,Delivered,Standard,S004,Mall Road,E004,David Wilson
+C006,Lisa Anderson,9876543215,Female,29,North,Premium,P006,Blender,Philips,Home,kitchen,appliance,1,49.99,10,49.99,44.99,2023-10-20,Debit Card,Delivered,Standard,S001,Downtown Mall,E001,Alice Johnson
+C007,David Miller,9876543216,Male,38,South,Regular,P007,Football,Adidas,Sports,sports,ball,2,29.99,0,59.98,59.98,2023-10-21,Credit Card,Pending,Express,S002,City Center,E002,Bob Williams
+C008,Maria Garcia,9876543217,Female,33,East,Premium,P008,Perfume,Chanel,Beauty,fragrance,luxury,1,89.99,5,89.99,85.49,2023-10-22,UPI,Shipped,Standard,S003,Tech Park,E003,Charlie Davis
+C009,James Wilson,9876543218,Male,45,West,Regular,P009,Table Lamp,IKEA,Home,lighting,decor,1,39.99,15,39.99,33.99,2023-10-23,Cash,Delivered,Standard,S004,Mall Road,E004,David Wilson
+C010,Patricia Lee,9876543219,Female,27,Central,Premium,P010,Novel,Penguin,Books,fiction,bestseller,3,14.99,0,44.97,44.97,2023-10-24,Debit Card,Delivered,Standard,S005,Book Street,E005,Eva Green
